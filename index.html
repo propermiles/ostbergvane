@@ -507,7 +507,7 @@ if('IntersectionObserver' in window&&!reduce){
   svg.classList.add('pend');
 }
 /* form */
-$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`Thank you, ${$('#fn').value.trim()||'there'}. This is a demo site, so nothing was sent.`;e.target.reset()});
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`Thanks, ${$('#fn').value.trim()||'there'}.`;e.target.reset()});
 
 /* ---------- globe ---------- */
 const cv=$('#globe'),ctx=cv.getContext('2d');
